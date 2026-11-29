@@ -154,7 +154,7 @@ with two deltas: paths derive from `provider_prefix()`, and the
 capability + certification-metrics handlers announce
 `announced_version()` instead of the literal "6.5".
 
-**Admin/RFW**: core pages + a US settings page whose version
+**Admin/SDUI**: core pages + a US settings page whose version
 selector lists the FDX versions this deployment supports (from
 profile config), defaulting to the configured one.
 

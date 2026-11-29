@@ -19,7 +19,7 @@ statement data to registered recipients over the `/fdx/v{major}/*`
 API (the major segment from the configured `OPENFIN8_US_VERSION`),
 enforces consent on every request with CSDF data minimization, and
 serves the recipient-side surfaces (`/v1/recipient/*`) used by
-eFinTech-style apps and the platform-hosted consent RFW screens.
+eFinTech-style apps and the platform-hosted consent SDUI screens.
 The provider and the recipient are independent organizations: the
 recipient registers its OAuth client at the provider's authorization
 server (DCR, RFC 7591), and each institution keeps its own consent

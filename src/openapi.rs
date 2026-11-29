@@ -10,7 +10,7 @@
 use utoipa::OpenApi;
 
 use openfin8_core::consent_records;
-use openfin8_core::consent_rfw;
+use openfin8_core::consent_sdui;
 use openfin8_core::dtos;
 use openfin8_core::flow;
 use openfin8_core::handlers;
@@ -80,10 +80,10 @@ use openfin8_core::pip;
         openfin8_core::recurring::list_recurring_payment_occurrences,
         openfin8_core::recurring::create_recurring_payment,
         openfin8_core::operations::get_operation_support,
-        openfin8_core::consent_rfw::auth_consent_accounts,
-        openfin8_core::consent_rfw::auth_consent_ui,
-        openfin8_core::consent_rfw::auth_consent_approve,
-        openfin8_core::consent_rfw::auth_consent_deny,
+        openfin8_core::consent_sdui::auth_consent_accounts,
+        openfin8_core::consent_sdui::auth_consent_ui,
+        openfin8_core::consent_sdui::auth_consent_approve,
+        openfin8_core::consent_sdui::auth_consent_deny,
         handlers::consent_callback,
         handlers::get_accounts,
         handlers::get_account_detail,
@@ -160,8 +160,8 @@ use openfin8_core::pip;
         consent_records::UpdateConsentLifecycleRequest,
         pip::CreatePipPartyRequest,
         pip::CreatePipPaymentMethodRequest,
-        consent_rfw::ConsentApproveRequest,
-        consent_rfw::ConsentDenyRequest,
+        consent_sdui::ConsentApproveRequest,
+        consent_sdui::ConsentDenyRequest,
     )),
     security(),
     tags(

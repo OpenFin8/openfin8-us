@@ -323,7 +323,7 @@ fn consent_providers_json() -> Vec<serde_json::Value> {
     })]
 }
 
-/// Consent flow declaring the FDX consent RFW surface (design §4.3b).
+/// Consent flow declaring the FDX consent SDUI surface (design §4.3b).
 fn consent_flows_json() -> Vec<serde_json::Value> {
     vec![serde_json::json!({
         "id": "fdx_data_sharing",
