@@ -1,7 +1,6 @@
 # OpenFin8:US - README
 
 [![License: Apache 2.0](https://img.shields.io/badge/License-Apache_2.0-blue.svg)](https://github.com/OpenFin8/openfin8-us/blob/main/LICENSE)
-[![Built with Rust](https://img.shields.io/badge/Built%20with%20Rust-orange.svg)](https://www.rust-lang.org/)
 [![Docs](https://img.shields.io/badge/docs/read-3aa757.svg)](https://bank8.dev/docs/services/open-us)
 [![Website](https://img.shields.io/badge/website-bank8.dev-1a73e8.svg)](https://bank8.dev)
 
@@ -13,7 +12,7 @@ OpenFin8:US.
 
 ## Summary
 
-OpenFin8:US is a Rust service that plays the FDX **data provider**
+OpenFin8:US is a service that plays the FDX **data provider**
 role for the US market: it serves consented account/transaction/
 statement data to registered recipients over the `/fdx/v{major}/*`
 API (the major segment from the configured `OPENFIN8_US_VERSION`),
