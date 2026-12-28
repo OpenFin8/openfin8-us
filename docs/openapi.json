@@ -1522,7 +1522,7 @@
   "components": {
     "schemas": {
       "AccountsPassthrough": {
-        "description": "FDX account/customer/statement passthrough envelope (OAPEC-9 honest\nfreeform): the forwarded provider document (Ledger/Payments payload,\nCSDF-minimized) is provider-controlled, so the response body IS the\nforwarded document itself - serialized transparently (wire-identical),\ndocumented as an open object to keep the schema non-empty without\ninventing fields the ledger owns."
+        "description": "FDX account/customer/statement passthrough envelope (honest\nfreeform): the forwarded provider document (Ledger/Payments payload,\nCSDF-minimized) is provider-controlled, so the response body IS the\nforwarded document itself - serialized transparently (wire-identical),\ndocumented as an open object to keep the schema non-empty without\ninventing fields the ledger owns."
       },
       "AdminAuditRow": {
         "type": "object",
@@ -2211,7 +2211,7 @@
       },
       "ConsentStartResponse": {
         "type": "object",
-        "description": "Consent-start redirect (OAPEC-9 typed body).",
+        "description": "Consent-start redirect (typed body).",
         "required": [
           "consent_id",
           "authorization_url",
@@ -4101,7 +4101,7 @@
       },
       "ServiceHealth": {
         "type": "object",
-        "description": "Liveness/build identity (OAPEC-9 typed body).",
+        "description": "Liveness/build identity (typed body).",
         "required": [
           "status",
           "service",
